@@ -15,14 +15,29 @@ load_dotenv(BASE_DIR / ".env")
 if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
-BACKEND_URL = os.getenv("BACKEND_URL", "http://localhost:8000").rstrip("/")
-
 st.set_page_config(
     page_title="StockPilot AI | UrbanCart Admin",
     page_icon="🧥",
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+
+def _resolve_backend_url() -> str:
+    """Resolve backend URL from environment variable or Streamlit Cloud secrets."""
+    env_url = os.getenv("BACKEND_URL")
+    if env_url:
+        return env_url.rstrip("/")
+    try:
+        secret_url = st.secrets.get("BACKEND_URL")
+        if secret_url:
+            return str(secret_url).rstrip("/")
+    except Exception:
+        pass
+    return "http://localhost:8000"
+
+
+BACKEND_URL = _resolve_backend_url()
 
 # ---------------------------------------------------------------------------
 # Custom SaaS Styling (Clean White + Dark Navy + Purple/Blue Accents)

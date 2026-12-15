@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "stockpilot-ai": {
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["mcp-server\\main.py", "--transport", "stdio"],
+      "env": {
+        "MCP_API_KEY": "uc_agent_live_demo_key_2026"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+sku,name,category,size,color,price,cost_price,stock_quantity,reorder_level,supplier
+UC-TEE-010,UrbanCart Vintage Wash Graphic Tee,T-Shirts,M,Washed Slate,42.00,15.00,65,20,LoomCraft Apparel
+UC-HDY-010,UrbanCart Midweight French Terry Hoodie,Hoodies,L,Forest Green,84.00,33.00,28,15,NorthStitch Textiles
+UC-DNM-010,UrbanCart Raw Indigo Relaxed Jeans,Denim,32,Raw Indigo,128.00,50.00,19,12,DenimWorks Mill
+UC-ACC-010,UrbanCart Embroidered Dad Cap,Accessories,One Size,Midnight Navy,32.00,10.00,95,25,MetroKnit Studio
+UC-OUT-010,UrbanCart Quilted Liner Jacket,Outerwear,L,Charcoal,135.00,54.00,11,12,Apex Outerwear Co.
